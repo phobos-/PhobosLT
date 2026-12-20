@@ -2,7 +2,7 @@
 
 #include <math.h>
 
-KalmanFilter::KalmanFilter() {
+KalmanFilter::KalmanFilter() : cov(0.0f), x(NAN) {
     R = 1;  // noise power desirable
     Q = 1;  // noise power estimated
     A = 1;
